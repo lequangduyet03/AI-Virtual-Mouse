@@ -91,7 +91,7 @@ Gesture	Mode	Action
 🖐️ Index + Middle + Ring	SCROLL	Scroll up / down
 ⚙️ Installation
 1️⃣ Clone the repository
-git clone https://github.com/your-username/ai-virtual-mouse
+git clone https://github.com/lequangduyet03/AI-Virtual-Mouse.git
 cd ai-virtual-mouse
 2️⃣ Install dependencies
 pip install opencv-python mediapipe numpy autopy pyautogui
@@ -125,7 +125,6 @@ AI-Virtual-Mouse/
 ├── AIVirtualMouseProject.py   # Main application logic
 ├── HandTrackingModule.py      # Hand detection & gesture utilities
 ├── README.md
-📈 Results
 
 Real-time interaction with 25–35 FPS
 
